@@ -16,7 +16,7 @@
     "@better-auth/stripe": "1.7.7",
     "@libsql/client": "0.18.0",
     "@locus/db": "workspace:*",
-    "better-auth": "1.7.7",
+    "better-auth": "1.7.16",
     "drizzle-orm": "0.45.4",
     "stripe": "22.6.2"
   },
